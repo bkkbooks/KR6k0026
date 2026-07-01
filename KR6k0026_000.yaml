@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0026/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 根本說一切有部毘奈耶安居事
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T23/T23n1445.xml
+    old_id: T23n1445
+hash: sha256:1cb7695b126c1d6fa3aa1b054d4aaf558608965d0e4594638e8cb11b4d592f91

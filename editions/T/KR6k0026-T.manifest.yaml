@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6k0026/T/v1
+canonical_location: https://kanripo.org/bkk/KR6k0026/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 根本說一切有部毘奈耶安居事
+  identifiers:
+    krp: KR6k0026
+    cbeta: T23n1445
+    cbeta_old_id: T23n1445
+    authorityid: CA0001157
+    json_key: T1445
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T23/T23n1445.xml
+    old_id: T23n1445
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0026_000-T.yaml, hash: 'sha256:1cb7695b126c1d6fa3aa1b054d4aaf558608965d0e4594638e8cb11b4d592f91'}
+  - {seq: 1, filename: KR6k0026_001-T.yaml, hash: 'sha256:9555c0c716c8a48fcacbda3752da61fe9ed19779f393ccb19792cf2b537601f3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0026_000-T.markers.yaml, hash: 'sha256:101cc571a4138074958b2ce688c2af371885a7202c6e1a837099b18a83b07725'}
+  - {seq: 1, role: markers, filename: assets/KR6k0026_001-T.markers.yaml, hash: 'sha256:a285dad4236280501e640d33892a618ab5d86269a6739d7820b1d624dabd7b39'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0026_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4776
+  label: '根本說一切有部毘奈耶安居事
+
+    一卷'
+  type: juan
+  level: 1
+hash: sha256:1d0be16a968b0e1ef8be34ee3eb4c763a6c7bed196dc63efb91132d2fba132c8
